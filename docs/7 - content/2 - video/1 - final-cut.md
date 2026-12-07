@@ -121,7 +121,9 @@ Settings --> Video Codec
 
 ---
 
-- LUT: `DR-ACEScct_to_Rec_709_v3`
-- LUT: `SR-rec709_v3`
+- LUT (киношный): `DR-ACEScct_to_Rec_709_v3`
+- LUT (киношный): `SR-rec709_v3`
 - `Option + F` - сделать стоп-кадр
 - `Control + D` - изменить скорость
+- `Cmd + T` - fade-in с обеих сторон
+- `Option + T` - чтобы не было звуковых щелчков на склейках
