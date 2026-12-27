@@ -1,4 +1,4 @@
 ---
-title: Job
+title: Education
 sidebar_position: 9
 ---

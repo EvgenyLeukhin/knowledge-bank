@@ -8,3 +8,6 @@ sidebar_position: 8
 ## Food
 
 ## Clothes
+
+fashion
+Banking / payments

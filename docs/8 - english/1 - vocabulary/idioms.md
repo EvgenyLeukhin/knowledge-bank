@@ -3,6 +3,8 @@ title: Idioms
 sidebar_position: 2
 ---
 
+Collocations
+
 - Make yourself comfortable
 - I'm all ears!
 - It is what it is.
