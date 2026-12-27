@@ -1,6 +1,6 @@
 ---
 title: Idioms
-sidebar_position: 5
+sidebar_position: 2
 ---
 
 - Make yourself comfortable

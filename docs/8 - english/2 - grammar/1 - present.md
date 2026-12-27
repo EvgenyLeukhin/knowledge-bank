@@ -3,7 +3,7 @@ title: Present
 sidebar_position: 1
 ---
 
-<img src="../../../img/english/present.jpg" width="100%" alt="present.jpg" />
+<img src="../../../../img/english/present.jpg" width="100%" alt="present.jpg" />
 
 ## <mark>PRESENT SIMPLE</mark> (I do)
 
@@ -16,15 +16,15 @@ sidebar_position: 1
 
 Формула: `Подлежащее + to be(am/are/is)`
 
-<img src="../../../img/english/i-speak.jpg" width="300" alt="i-speak.jpg" />
+<img src="../../../../img/english/i-speak.jpg" width="300" alt="i-speak.jpg" />
 &nbsp;&nbsp;
-<img src="../../../img/english/he-speaks.jpg" width="300" alt="he-speaks.jpg" />
+<img src="../../../../img/english/he-speaks.jpg" width="300" alt="he-speaks.jpg" />
 &nbsp;&nbsp;
-<img src="../../../img/english/do-does.png" width="300" alt="do-does.png" />
+<img src="../../../../img/english/do-does.png" width="300" alt="do-does.png" />
 &nbsp;&nbsp;
-<img src="../../../img/english/do-not.png" width="300" alt="do-not.png" />
+<img src="../../../../img/english/do-not.png" width="300" alt="do-not.png" />
 
-<img src="../../../img/english/present-simple.jpg" width="560" alt="present-simple.jpg" />
+<img src="../../../../img/english/present-simple.jpg" width="560" alt="present-vsimple.jpg" />
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6Qd1xAikoQc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

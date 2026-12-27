@@ -3,7 +3,7 @@ title: Future
 sidebar_position: 3
 ---
 
-<img src="../../../img/english/future.jpg" width="100%" alt="future.jpg" />
+<img src="../../../../img/english/future.jpg" width="100%" alt="future.jpg" />
 
 ## <mark>FUTURE SIMPLE</mark> (I will do)
 

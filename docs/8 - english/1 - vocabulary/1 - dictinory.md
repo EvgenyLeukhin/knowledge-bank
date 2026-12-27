@@ -1,6 +1,6 @@
 ---
-title: Dictinory
-sidebar_position: 6
+title: Dictinory 5000
+sidebar_position: 1
 ---
 
 <table id="wordlist">

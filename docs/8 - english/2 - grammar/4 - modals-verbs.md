@@ -1,5 +1,5 @@
 ---
-title: Modals
+title: Modals verbs
 sidebar_position: 4
 ---
 

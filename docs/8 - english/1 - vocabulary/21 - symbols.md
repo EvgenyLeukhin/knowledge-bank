@@ -1,6 +1,6 @@
 ---
 title: Symbols
-sidebar_position: 8
+sidebar_position: 21
 ---
 
 ## Quotes
