@@ -1,5 +1,5 @@
 ---
-title: About
+title: About myself
 sidebar_position: 2
 ---
 
