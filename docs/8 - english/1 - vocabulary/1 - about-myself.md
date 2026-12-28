@@ -12,7 +12,7 @@ sidebar_position: 2
 - **place of birth** — место рождения
 - **nationality** — национальность, гражданство
 - **native language** — родной язык
-- **marital status** — семейное положение
+- <mark>marital status</mark> — семейное положение
 - **single** — не женат / не замужем
 - **married** — женат / замужем
 - **occupation** — род занятий
@@ -39,7 +39,9 @@ sidebar_position: 2
 - **good-looking** — привлекательный
 - **young** — молодой
 - **middle-aged** — средних лет
-- **elderly** — пожилой
+- **adult** — взрослый
+- **mature** — зрелый
+- <mark>elderly</mark> — пожилой
 - **fair hair** — светлые волосы
 - **dark hair** — тёмные волосы
 - **curly** — кудрявый
@@ -55,14 +57,14 @@ sidebar_position: 2
 - **cute** — милый
 - **pretty** — симпатичная
 - **attractive** — привлекательный
-- **plain** — невзрачный
+- <mark>plain</mark> — невзрачный
 - **wavy** — волнистый
 - **blond** — блондин, светловолосый
 - **brunette** — брюнетка
 - **gray hair** — седые волосы
 - **ponytail** — хвост (причёска)
-- **fringe / bangs** — чёлка
-- **pale** — бледный
+- <mark>fringe / bangs</mark> — чёлка
+- <mark>pale</mark> — бледный
 - **tanned** — загорелый
 - **scar** — шрам
 - **tattoo** — татуировка
@@ -84,7 +86,7 @@ sidebar_position: 2
 - **confident** — уверенный в себе
 - **shy** — застенчивый
 - **outgoing** — общительный
-- **reserved** — сдержанный
+- <mark>reserved</mark> — сдержанный
 - **patient** — терпеливый
 - **reliable** — надёжный
 - **stubborn** — упрямый
@@ -92,9 +94,9 @@ sidebar_position: 2
 - **curious** — любознательный
 - **easy-going** — лёгкий в общении
 - **brave** — смелый
-- **cowardly** — трусливый
+- <mark>cowardly</mark> — трусливый
 - **modest** — скромный
-- **arrogant** — высокомерный
+- <mark>arrogant</mark> — высокомерный
 - **responsible** — ответственный
 - **irresponsible** — безответственный
 - **creative** — творческий
@@ -107,9 +109,9 @@ sidebar_position: 2
 - **strict** — строгий
 - **punctual** — пунктуальный
 - **forgetful** — забывчивый
-- **absent-minded** — рассеянный
+- <mark>absent-minded</mark> — рассеянный
 - **bossy** — любящий командовать
-- **sincere** — искренний
+- <mark>sincere</mark> — искренний
 - **open-minded** — открытый новому
 - **sense of humor** — чувство юмора
 
@@ -128,11 +130,11 @@ sidebar_position: 2
 - **tired** — уставший
 - **bored** — скучающий
 - **proud** — гордый
-- **embarrassed** — смущённый
+- <mark>embarrassed</mark> — смущённый
 - **glad** — радостный, довольный
-- **delighted** — в восторге
+- <mark>delighted</mark> — в восторге
 - **satisfied** — удовлетворённый
-- **relieved** — испытывающий облегчение
+- <mark>relieved</mark> — испытывающий облегчение
 - **confused** — растерянный, запутавшийся
 - **annoyed** — раздражённый
 - **furious** — разъярённый
@@ -163,10 +165,10 @@ sidebar_position: 2
 - **to shave** — бриться
 - **to comb my hair** — причёсываться
 - **to put on makeup** — краситься
-- **to commute** — ездить на работу и обратно
-- **to run errands** — заниматься мелкими делами
+- <mark>to commute</mark> — ездить на работу и обратно
+- <mark>to run errands</mark> — заниматься мелкими делами
 - **to walk the dog** — выгуливать собаку
-- **to take a nap** — вздремнуть
+- <mark>to take a nap</mark> — вздремнуть
 - **to stay up late** — не ложиться допоздна
 
 ## Hobbies
@@ -183,8 +185,8 @@ sidebar_position: 2
 - **playing video games** — видеоигры
 - **free time / spare time** — свободное время
 - **painting** — живопись
-- **knitting** — вязание
-- **sewing** — шитьё
+- <mark>knitting</mark> — вязание
+- <mark>sewing</mark> — шитьё
 - **collecting** — коллекционирование
 - **board games** — настольные игры
 - **video editing** — видеомонтаж
@@ -220,8 +222,8 @@ sidebar_position: 2
 - **I'm not very good at cooking.** — Я не очень хорошо готовлю.
 - **I can't stand noise.** — Я терпеть не могу шум.
 - **I'm keen on cycling.** — Я увлекаюсь велоспортом.
-- **I'd rather stay at home.** — Я лучше останусь дома.
+- <mark>I'd rather stay at home.</mark> — Я лучше останусь дома.
 - **What's wrong?** — Что случилось?
 - **I'm in a good mood.** — У меня хорошее настроение.
-- **I'm fed up with it.** — Мне это надоело.
+- **I'm fed up with it.** — Мне это надоело / "Сыт по горло".
 - **It made my day.** — Это подняло мне настроение на весь день.

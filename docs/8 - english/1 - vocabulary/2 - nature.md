@@ -12,15 +12,15 @@ sidebar_position: 2
 - **season** — время года
 - **in winter** — зимой
 - **leaf / leaves** — лист / листья
-- **blossom** — цвести, цветение
+- <mark>blossom</mark> — цвести, цветение, расцветать
 - **harvest** — урожай
 - **snowfall** — снегопад
-- **snowflake** — снежинка
+- <mark>snowflake</mark> — снежинка
 - **snowman** — снеговик
 - **icicle** — сосулька
 - **puddle** — лужа
 - **to melt** — таять
-- **to bloom** — цвести
+- <mark>to bloom</mark> — цвести
 - **heat** — жара
 - **frost** — мороз, иней
 
@@ -31,7 +31,7 @@ sidebar_position: 2
 - **valley** — долина
 - **forest** — лес
 - **field** — поле
-- **meadow** — луг
+- <mark>meadow</mark> — луг
 - **desert** — пустыня
 - **river** — река
 - **lake** — озеро
@@ -39,7 +39,7 @@ sidebar_position: 2
 - **ocean** — океан
 - **island** — остров
 - **beach** — пляж
-- **coast** — побережье
+- **coast** — побережье (большой участок суши, часто с городами)
 - **waterfall** — водопад
 - **cave** — пещера
 - **volcano** — вулкан
@@ -47,21 +47,21 @@ sidebar_position: 2
 - **sunrise** — рассвет
 - **sunset** — закат
 - **stream** — ручей
-- **pond** — пруд
+- <mark>pond</mark> — пруд
 - **swamp** — болото
 - **steppe** — степь
 - **jungle** — джунгли
-- **cliff** — утёс
+- <mark>cliff</mark> — утёс
 - **rock** — скала, камень
 - **stone** — камень
 - **sand** — песок
 - **soil** — почва
 - **path** — тропа
-- **shore** — берег
+- <mark>shore</mark> — берег (узкая полоса у воды)
 - **river bank** — берег реки
 - **bay** — залив
-- **peninsula** — полуостров
-- **glacier** — ледник
+- <mark>peninsula</mark> — полуостров
+- <mark>glacier</mark> — ледник
 - **horizon** — горизонт
 - **wave** — волна
 
@@ -78,7 +78,7 @@ sidebar_position: 2
 - **cool** — прохладно
 - **cold** — холодно
 - **freezing** — очень холодно, мороз
-- **humid** — влажно
+- <mark>humid</mark> — влажно
 - **rain** — дождь
 - **snow** — снег
 - **ice** — лёд
@@ -96,16 +96,16 @@ sidebar_position: 2
 - **dry** — сухо
 - **wet** — мокро
 - **icy** — скользко, обледенело
-- **stuffy** — душно
-- **drizzle** — морось
+- <mark>stuffy</mark> — душно
+- <mark>drizzle</mark> — морось
 - **shower** — ливень, кратковременный дождь
-- **hail** — град
+- <mark>hail</mark> — град
 - **blizzard** — метель
 - **breeze** — лёгкий ветер
 - **thunder** — гром
 - **cloud** — облако
 - **fog** — туман
-- **hurricane** — ураган
+- <mark>hurricane</mark> — ураган
 - **heatwave** — период сильной жары
 
 ## Animals
@@ -126,8 +126,8 @@ sidebar_position: 2
 - **kitten** — котёнок
 - **puppy** — щенок
 - **rabbit** — кролик
-- **guinea pig** — морская свинка
-- **rooster** — петух
+- <mark>guinea pig</mark> — морская свинка
+- <mark>rooster</mark> — петух
 - **goose / geese** — гусь / гуси
 - **turkey** — индейка
 - **donkey** — осёл
@@ -139,7 +139,7 @@ sidebar_position: 2
 - **fox** — лиса
 - **hare** — заяц
 - **squirrel** — белка
-- **hedgehog** — ёж
+- <mark>hedgehog</mark> — ёж
 - **deer** — олень
 - **elk / moose** — лось
 - **lion** — лев
@@ -154,24 +154,24 @@ sidebar_position: 2
 - **owl** — сова
 - **fish** — рыба
 - **shark** — акула
-- **whale** — кит
+- <mark>whale</mark> — кит
 - **giraffe** — жираф
 - **zebra** — зебра
 - **camel** — верблюд
 - **kangaroo** — кенгуру
 - **crocodile** — крокодил
 - **chameleon** — хамелеон
-- **beaver** — бобёр
+- <mark>beaver</mark> — бобёр
 - **bat** — летучая мышь
 - **rat** — крыса
 - **mouse / mice** — мышь / мыши
-- **wild boar** — кабан
+- <mark>wild boar</mark> — кабан
 - **dolphin** — дельфин
 - **seal** — тюлень
 - **octopus** — осьминог
 - **crab** — краб
 - **penguin** — пингвин
-- **pigeon** — голубь
+- <mark>pigeon</mark> — голубь
 - **sparrow** — воробей
 - **crow** — ворона
 - **swan** — лебедь
@@ -187,32 +187,32 @@ sidebar_position: 2
 - **dragonfly** — стрекоза
 - **beetle** — жук
 - **ladybug / ladybird** — божья коровка
-- **wasp** — оса
+- <mark>wasp</mark> — оса
 - **grasshopper** — кузнечик
-- **tick** — клещ
+- <mark>tick</mark> — клещ
 
 ## Plants
 
 - **tree** — дерево
 - **flower** — цветок
 - **grass** — трава
-- **bush** — куст
-- **oak** — дуб
+- <mark>bush</mark> — куст
+- <mark>oak</mark> — дуб
 - **birch** — берёза
 - **pine** — сосна
 - **mushroom** — гриб
 - **root** — корень
 - **branch** — ветка
 - **rose** — роза
-- **tulip** — тюльпан
-- **daisy** — ромашка, маргаритка
+- <mark>tulip</mark> — тюльпан
+- <mark>daisy</mark> — ромашка, маргаритка
 - **sunflower** — подсолнух
-- **dandelion** — одуванчик
-- **maple** — клён
-- **spruce** — ель
+- <mark>dandelion</mark> — одуванчик
+- <mark>maple</mark> — клён
+- <mark>spruce</mark> — ель
 - **seed** — семя
 - **trunk** — ствол
-- **moss** — мох
+- <mark>moss</mark> — мох
 
 ## Environment
 
@@ -222,19 +222,19 @@ sidebar_position: 2
 - **global warming** — глобальное потепление
 - **waste / rubbish / garbage** — отходы, мусор
 - **recycle** — перерабатывать
-- **renewable energy** — возобновляемая энергия
-- **endangered species** — вымирающие виды
-- **flood** — наводнение
-- **drought** — засуха
+- <mark>renewable energy</mark> — возобновляемая энергия
+- <mark>endangered species</mark> — вымирающие виды
+- <mark>flood</mark> — наводнение
+- <mark>drought</mark> — засуха
 - **earthquake** — землетрясение
 - **wildfire** — лесной пожар
 - **carbon footprint** — углеродный след
 - **solar power** — солнечная энергия
 - **wind power** — ветряная энергия
-- **deforestation** — вырубка лесов
+- <mark>deforestation</mark> — вырубка лесов
 - **nature reserve** — заповедник
 - **plastic waste** — пластиковые отходы
-- **natural disaster** — стихийное бедствие
+- <mark>natural disaster</mark> — стихийное бедствие
 - **wildlife** — дикая природа
 
 ## Phrases
@@ -251,7 +251,7 @@ sidebar_position: 2
 - **Let's go for a walk in the forest.** — Пойдём погуляем в лесу.
 - **Do you have any pets?** — У вас есть домашние животные?
 - **We need to protect the environment.** — Нужно беречь окружающую среду.
-- **It's pouring.** — Льёт как из ведра.
+- <mark>It's pouring.</mark> — Льёт как из ведра.
 - **It's freezing cold.** — Очень холодно.
 - **It's boiling hot.** — Ужасно жарко.
 - **It's slippery outside.** — На улице скользко.
@@ -265,4 +265,4 @@ sidebar_position: 2
 - **I'm a cat person.** — Я кошатник.
 - **I'm allergic to cats.** — У меня аллергия на кошек.
 - **I love being outdoors.** — Я люблю бывать на природе.
-- **Don't litter.** — Не мусорьте.
+- <mark>Don't litter.</mark> — Не мусорьте.
