@@ -2,3 +2,207 @@
 title: Music
 sidebar_position: 17
 ---
+
+## Basics
+
+- **music** — музыка
+- **song** — песня
+- **lyrics** — текст песни
+- **melody / tune** — мелодия
+- **rhythm** — ритм
+- **beat** — бит, такт
+- **chorus** — припев
+- **verse** — куплет
+- **note** — нота
+- **chord** — аккорд
+- **voice** — голос
+- **sound** — звук
+- **volume** — громкость
+- **loud** — громкий
+- **quiet** — тихий
+- **catchy** — запоминающийся
+- **live music** — живая музыка
+- **tempo** — темп
+- **harmony** — гармония
+- **pitch** — высота звука
+- **scale** — гамма
+- **key** — тональность
+- **major** — мажор
+- **minor** — минор
+- **bridge** — бридж (часть песни)
+- **intro** — вступление
+- **solo** — соло
+- **cover** — кавер
+- **remix** — ремикс
+- **hit** — хит
+- **tone-deaf** — без музыкального слуха
+- **sheet music** — ноты
+- **upbeat** — бодрый, ритмичный
+- **slow** — медленный
+- **sad song** — грустная песня
+- **background music** — фоновая музыка
+
+## Genres
+
+- **genre** — жанр
+- **pop** — поп
+- **rock** — рок
+- **hip-hop** — хип-хоп
+- **rap** — рэп
+- **jazz** — джаз
+- **blues** — блюз
+- **classical music** — классическая музыка
+- **electronic music** — электронная музыка
+- **folk music** — народная музыка
+- **country** — кантри
+- **heavy metal** — хеви-метал
+- **soundtrack** — саундтрек
+- **indie** — инди
+- **punk** — панк
+- **metal** — метал
+- **soul** — соул
+- **R&B** — ритм-н-блюз
+- **reggae** — регги
+- **disco** — диско
+- **techno** — техно
+- **house** — хаус
+- **ambient** — эмбиент
+- **opera** — опера
+- **ballad** — баллада
+- **instrumental music** — инструментальная музыка
+- **lullaby** — колыбельная
+- **anthem** — гимн
+
+## Instruments
+
+- **musical instrument** — музыкальный инструмент
+- **guitar** — гитара
+- **bass guitar** — бас-гитара
+- **piano** — фортепиано
+- **keyboard** — синтезатор, клавишные
+- **drums** — барабаны
+- **violin** — скрипка
+- **cello** — виолончель
+- **flute** — флейта
+- **trumpet** — труба
+- **saxophone** — саксофон
+- **accordion** — аккордеон
+- **harmonica** — губная гармошка
+- **string** — струна
+- **acoustic guitar** — акустическая гитара
+- **electric guitar** — электрогитара
+- **ukulele** — укулеле
+- **harp** — арфа
+- **double bass** — контрабас
+- **clarinet** — кларнет
+- **trombone** — тромбон
+- **organ** — орган
+- **synthesizer** — синтезатор
+- **tambourine** — бубен
+- **triangle** — треугольник
+- **bow** — смычок
+- **pick** — медиатор
+- **amplifier** — усилитель
+- **tuner** — тюнер
+- **to tune** — настраивать
+
+## People
+
+- **musician** — музыкант
+- **singer** — певец, певица
+- **composer** — композитор
+- **songwriter** — автор песен
+- **band** — группа
+- **orchestra** — оркестр
+- **choir** — хор
+- **conductor** — дирижёр
+- **guitarist** — гитарист
+- **drummer** — барабанщик
+- **pianist** — пианист
+- **fan** — поклонник
+- **vocalist** — вокалист
+- **lead singer** — солист
+- **backing singer** — бэк-вокалист
+- **rapper** — рэпер
+- **bass player** — басист
+- **violinist** — скрипач
+- **DJ** — диджей
+- **sound engineer** — звукорежиссёр
+- **music producer** — музыкальный продюсер
+- **duo** — дуэт
+- **listener** — слушатель
+- **audience** — публика
+
+## Recording and concerts
+
+- **album** — альбом
+- **single** — сингл
+- **track** — трек
+- **playlist** — плейлист
+- **record** — пластинка, записывать
+- **recording studio** — студия звукозаписи
+- **headphones** — наушники
+- **speakers** — колонки
+- **microphone** — микрофон
+- **concert / gig** — концерт
+- **festival** — фестиваль
+- **stage** — сцена
+- **tour** — гастроли
+- **to sing** — петь
+- **to play the guitar** — играть на гитаре
+- **to perform** — выступать
+- **to compose** — сочинять музыку
+- **to release an album** — выпустить альбом
+- **to rehearse** — репетировать
+- **music video** — клип
+- **demo** — демозапись
+- **record label** — звукозаписывающая компания
+- **streaming service** — стриминговый сервис
+- **vinyl** — винил
+- **chart** — хит-парад
+- **encore** — выход на бис
+- **backstage** — за кулисами
+- **venue** — концертная площадка
+- **opening act** — разогрев
+- **applause** — аплодисменты
+- **setlist** — список песен на концерте
+- **lip-syncing** — пение под фонограмму
+- **to record a song** — записать песню
+- **to practice** — репетировать, упражняться
+- **to hum** — напевать, мычать мелодию
+- **to whistle** — свистеть
+- **to dance** — танцевать
+- **to clap** — хлопать
+
+## Phrases
+
+- **What kind of music do you like?** — Какая музыка вам нравится?
+- **I'm a big fan of rock.** — Я большой поклонник рока.
+- **Who's your favorite singer?** — Кто твой любимый певец?
+- **Do you play any instruments?** — Вы играете на каких-нибудь инструментах?
+- **I play the piano.** — Я играю на фортепиано.
+- **I listen to music on the way to work.** — Я слушаю музыку по дороге на работу.
+- **Turn it up!** — Сделай погромче!
+- **Could you turn it down, please?** — Сделай, пожалуйста, потише.
+- **This song is stuck in my head.** — Эта песня застряла у меня в голове.
+- **I love this song!** — Обожаю эту песню!
+- **She has a beautiful voice.** — У неё красивый голос.
+- **He sings out of tune.** — Он фальшивит.
+- **I have an ear for music.** — У меня есть музыкальный слух.
+- **Let's go to a concert.** — Пойдём на концерт.
+- **What are you listening to?** — Что ты слушаешь?
+- **Who sings this song?** — Кто поёт эту песню?
+- **What's this song called?** — Как называется эта песня?
+- **Have you heard their new album?** — Ты слышал их новый альбом?
+- **It's my favorite band.** — Это моя любимая группа.
+- **I know the lyrics by heart.** — Я знаю текст наизусть.
+- **This song reminds me of summer.** — Эта песня напоминает мне о лете.
+- **It gives me goosebumps.** — У меня от этого мурашки.
+- **Are you going to the concert?** — Ты идёшь на концерт?
+- **The tickets are sold out.** — Билеты распроданы.
+- **The concert was amazing.** — Концерт был потрясающий.
+- **How long have you been playing the guitar?** — Как давно ты играешь на гитаре?
+- **I'm learning to play the drums.** — Я учусь играть на барабанах.
+- **I can't sing at all.** — Я совсем не умею петь.
+- **Can you play something for us?** — Сыграешь нам что-нибудь?
+- **It's not my cup of tea.** — Это не в моём вкусе.

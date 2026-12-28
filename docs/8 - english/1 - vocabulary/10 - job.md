@@ -2,3 +2,212 @@
 title: Job
 sidebar_position: 10
 ---
+
+## Professions
+
+- **doctor** — врач
+- **nurse** — медсестра
+- **teacher** — учитель
+- **engineer** — инженер
+- **software developer** — разработчик ПО
+- **designer** — дизайнер
+- **accountant** — бухгалтер
+- **lawyer** — юрист
+- **manager** — менеджер, руководитель
+- **salesperson** — продавец
+- **driver** — водитель
+- **cook / chef** — повар / шеф-повар
+- **builder** — строитель
+- **electrician** — электрик
+- **plumber** — сантехник
+- **hairdresser** — парикмахер
+- **police officer** — полицейский
+- **firefighter** — пожарный
+- **photographer** — фотограф
+- **journalist** — журналист
+- **architect** — архитектор
+- **scientist** — учёный
+- **dentist** — стоматолог
+- **pharmacist** — фармацевт
+- **veterinarian / vet** — ветеринар
+- **pilot** — пилот
+- **flight attendant** — бортпроводник
+- **soldier** — солдат
+- **farmer** — фермер
+- **mechanic** — механик
+- **carpenter** — плотник
+- **welder** — сварщик
+- **tailor** — портной
+- **waiter** — официант
+- **cashier** — кассир
+- **courier** — курьер
+- **security guard** — охранник
+- **cleaner** — уборщик
+- **translator / interpreter** — переводчик (письменный / устный)
+- **psychologist** — психолог
+- **real estate agent** — риелтор
+
+## Employment
+
+- **job** — работа, должность
+- **work** — работа, труд (неисчисляемое)
+- **career** — карьера
+- **employer** — работодатель
+- **employee** — сотрудник
+- **boss** — начальник
+- **team** — команда
+- **company** — компания
+- **department** — отдел
+- **position** — должность
+- **contract** — договор
+- **full-time** — на полную ставку
+- **part-time** — на неполную ставку
+- **remote work** — удалённая работа
+- **freelancer** — фрилансер
+- **self-employed** — самозанятый
+- **unemployed** — безработный
+- **shift** — смена
+- **staff** — персонал
+- **workplace** — рабочее место
+- **headquarters** — главный офис
+- **branch** — филиал
+- **HR department** — отдел кадров
+- **CEO** — генеральный директор
+- **supervisor** — непосредственный начальник
+- **subordinate** — подчинённый
+- **trainee / intern** — стажёр
+- **internship** — стажировка
+- **probation period** — испытательный срок
+- **permanent job** — постоянная работа
+- **temporary job** — временная работа
+- **side job** — подработка
+- **flexible hours** — гибкий график
+- **night shift** — ночная смена
+
+## Salary and conditions
+
+- **salary** — зарплата, оклад
+- **wage** — почасовая или сдельная оплата
+- **bonus** — премия
+- **raise** — повышение зарплаты
+- **promotion** — повышение в должности
+- **vacation / holiday** — отпуск
+- **sick leave** — больничный
+- **day off** — выходной
+- **overtime** — сверхурочная работа
+- **working hours** — рабочие часы
+- **benefits** — льготы, соцпакет
+- **gross salary** — зарплата до вычета налогов
+- **net salary** — зарплата на руки
+- **hourly rate** — почасовая ставка
+- **payday** — день зарплаты
+- **pay slip** — расчётный листок
+- **advance** — аванс
+- **health insurance** — медицинская страховка
+- **paid leave** — оплачиваемый отпуск
+- **pension** — пенсия
+- **lunch break** — обеденный перерыв
+- **business trip** — командировка
+- **dress code** — дресс-код
+
+## Job search
+
+- **vacancy / job opening** — вакансия
+- **resume / CV** — резюме
+- **cover letter** — сопроводительное письмо
+- **job interview** — собеседование
+- **candidate** — кандидат
+- **experience** — опыт
+- **skills** — навыки
+- **strengths** — сильные стороны
+- **weaknesses** — слабые стороны
+- **to apply for a job** — откликнуться на вакансию
+- **to hire** — нанимать
+- **to fire** — уволить
+- **to be laid off** — попасть под сокращение
+- **to quit / to resign** — уволиться
+- **applicant** — соискатель
+- **qualification** — квалификация
+- **requirements** — требования
+- **responsibilities** — обязанности
+- **achievement** — достижение
+- **reference** — рекомендация
+- **job offer** — предложение о работе
+- **recruiter** — рекрутер
+- **to submit** — подать, отправить
+- **to be hired** — получить работу
+- **to accept an offer** — принять предложение
+- **to turn down an offer** — отклонить предложение
+- **to give notice** — подать заявление об уходе
+
+## At the office
+
+- **meeting** — встреча, совещание
+- **deadline** — крайний срок
+- **task** — задача
+- **project** — проект
+- **report** — отчёт
+- **schedule** — график
+- **colleague** — коллега
+- **client** — клиент
+- **agenda** — повестка
+- **to be in charge of** — отвечать за
+- **to discuss** — обсуждать
+- **to postpone** — отложить
+- **to cancel** — отменить
+- **conference call** — групповой звонок
+- **presentation** — презентация
+- **invoice** — счёт на оплату
+- **paperwork** — бумажная работа
+- **document** — документ
+- **copy** — копия
+- **feedback** — обратная связь
+- **goal** — цель
+- **priority** — приоритет
+- **issue** — проблема, вопрос
+- **solution** — решение
+- **estimate** — оценка (сроков, стоимости)
+- **to delegate** — делегировать
+- **to approve** — одобрить
+- **to reschedule** — перенести
+- **to attend a meeting** — присутствовать на совещании
+- **to deal with** — заниматься чем-то, справляться
+- **to follow up** — вернуться к вопросу
+- **to be on time** — успеть вовремя
+- **to be behind schedule** — отставать от графика
+
+## Phrases
+
+- **What do you do?** — Кем вы работаете?
+- **I work for an IT company.** — Я работаю в IT-компании.
+- **I work from home.** — Я работаю из дома.
+- **I'm looking for a job.** — Я ищу работу.
+- **Tell me about yourself.** — Расскажите о себе.
+- **I have five years of experience.** — У меня пять лет опыта.
+- **Why did you leave your last job?** — Почему вы ушли с прошлой работы?
+- **What are your salary expectations?** — Каковы ваши зарплатные ожидания?
+- **When can you start?** — Когда вы можете приступить?
+- **I'm responsible for ...** — Я отвечаю за ...
+- **Let's schedule a meeting.** — Давайте назначим встречу.
+- **Could you send me the file?** — Не могли бы вы прислать мне файл?
+- **We need to meet the deadline.** — Нам нужно уложиться в срок.
+- **I'm swamped with work.** — Я завален работой.
+- **Let's take a break.** — Давайте сделаем перерыв.
+- **I'll get back to you.** — Я вернусь к вам с ответом.
+- **What are your strengths?** — Каковы ваши сильные стороны?
+- **I'm a fast learner.** — Я быстро учусь.
+- **I work well in a team.** — Я хорошо работаю в команде.
+- **Do you have any questions for us?** — У вас есть к нам вопросы?
+- **I got the job!** — Меня взяли на работу!
+- **I got promoted.** — Меня повысили.
+- **I'm on vacation until Monday.** — Я в отпуске до понедельника.
+- **I'm calling in sick today.** — Я сегодня не выйду, заболел.
+- **Can I take a day off?** — Можно взять выходной?
+- **Sorry, I'm running late.** — Извините, я опаздываю.
+- **Are you available at three?** — Вы свободны в три?
+- **Let's get down to business.** — Давайте перейдём к делу.
+- **Let me check.** — Дайте проверю.
+- **Please find the file attached.** — Файл во вложении.
+- **Thank you for your quick reply.** — Спасибо за быстрый ответ.
+- **Keep me posted.** — Держите меня в курсе.
+- **Let's call it a day.** — На сегодня хватит.

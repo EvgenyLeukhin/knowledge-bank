@@ -2,3 +2,239 @@
 title: Science
 sidebar_position: 11
 ---
+
+## Fields
+
+- **science** — наука
+- **mathematics** — математика
+- **physics** — физика
+- **chemistry** — химия
+- **biology** — биология
+- **astronomy** — астрономия
+- **geology** — геология
+- **medicine** — медицина
+- **psychology** — психология
+- **economics** — экономика (наука)
+- **engineering** — инженерное дело
+- **computer science** — информатика
+- **botany** — ботаника
+- **zoology** — зоология
+- **ecology** — экология
+- **genetics** — генетика
+- **linguistics** — лингвистика
+- **sociology** — социология
+- **archaeology** — археология
+- **statistics** — статистика
+- **robotics** — робототехника
+- **natural sciences** — естественные науки
+- **the humanities** — гуманитарные науки
+
+## Research
+
+- **scientist** — учёный
+- **researcher** — исследователь
+- **research** — исследование (неисчисляемое)
+- **study** — исследование, работа
+- **experiment** — эксперимент
+- **laboratory / lab** — лаборатория
+- **theory** — теория
+- **hypothesis** — гипотеза
+- **evidence** — доказательства (неисчисляемое)
+- **data** — данные
+- **result** — результат
+- **conclusion** — вывод
+- **method** — метод
+- **discovery** — открытие
+- **invention** — изобретение
+- **to discover** — открывать, обнаруживать
+- **to invent** — изобретать
+- **to prove** — доказывать
+- **to measure** — измерять
+- **to observe** — наблюдать
+- **to analyze** — анализировать
+- **to develop** — разрабатывать
+- **fact** — факт
+- **sample** — образец
+- **survey** — опрос
+- **analysis** — анализ
+- **accuracy** — точность
+- **error** — погрешность, ошибка
+- **observation** — наблюдение
+- **cause** — причина
+- **effect** — следствие, эффект
+- **source** — источник
+- **article / paper** — статья
+- **scientific journal** — научный журнал
+- **breakthrough** — прорыв
+- **Nobel Prize** — Нобелевская премия
+- **to explore** — исследовать
+- **to test** — проверять
+- **to compare** — сравнивать
+- **to calculate** — вычислять
+- **to assume** — предполагать
+- **to confirm** — подтверждать
+- **to publish** — публиковать
+
+## Physics and chemistry
+
+- **energy** — энергия
+- **force** — сила
+- **gravity** — гравитация
+- **speed** — скорость
+- **mass** — масса
+- **weight** — вес
+- **light** — свет
+- **sound** — звук
+- **heat** — тепло
+- **electricity** — электричество
+- **atom** — атом
+- **molecule** — молекула
+- **substance** — вещество
+- **liquid** — жидкость
+- **solid** — твёрдое тело
+- **gas** — газ
+- **metal** — металл
+- **oxygen** — кислород
+- **hydrogen** — водород
+- **carbon** — углерод
+- **matter** — материя, вещество
+- **pressure** — давление
+- **temperature** — температура
+- **volume** — объём
+- **density** — плотность
+- **power** — мощность
+- **motion** — движение
+- **friction** — трение
+- **magnet** — магнит
+- **wave** — волна
+- **radiation** — излучение
+- **electric current** — электрический ток
+- **voltage** — напряжение
+- **nucleus** — ядро
+- **electron** — электрон
+- **chemical element** — химический элемент
+- **chemical reaction** — химическая реакция
+- **acid** — кислота
+- **nitrogen** — азот
+- **iron** — железо
+- **gold** — золото
+- **silver** — серебро
+- **copper** — медь
+- **aluminum** — алюминий
+
+## Biology
+
+- **cell** — клетка
+- **gene** — ген
+- **DNA** — ДНК
+- **evolution** — эволюция
+- **species** — вид, виды
+- **organism** — организм
+- **bacteria** — бактерии
+- **virus** — вирус
+- **tissue** — ткань
+- **protein** — белок
+- **nutrition** — питание
+- **photosynthesis** — фотосинтез
+- **mutation** — мутация
+- **natural selection** — естественный отбор
+- **ecosystem** — экосистема
+- **mammal** — млекопитающее
+- **reptile** — рептилия
+- **predator** — хищник
+- **prey** — добыча
+- **microscope** — микроскоп
+
+## Space
+
+- **space** — космос
+- **universe** — вселенная
+- **galaxy** — галактика
+- **star** — звезда
+- **planet** — планета
+- **Earth** — Земля
+- **Moon** — Луна
+- **Sun** — Солнце
+- **satellite** — спутник
+- **orbit** — орбита
+- **spaceship / spacecraft** — космический корабль
+- **astronaut** — астронавт
+- **telescope** — телескоп
+- **solar system** — Солнечная система
+- **black hole** — чёрная дыра
+- **comet** — комета
+- **asteroid** — астероид
+- **meteorite** — метеорит
+- **the Milky Way** — Млечный Путь
+- **Mars** — Марс
+- **Venus** — Венера
+- **rocket** — ракета
+- **launch** — запуск
+- **space station** — космическая станция
+- **eclipse** — затмение
+- **light year** — световой год
+- **zero gravity** — невесомость
+
+## Numbers and calculations
+
+- **number** — число
+- **to add** — складывать
+- **to subtract** — вычитать
+- **to multiply** — умножать
+- **to divide** — делить
+- **equal** — равный
+- **average** — среднее значение
+- **percent** — процент
+- **half** — половина
+- **quarter** — четверть
+- **digit** — цифра
+- **sum** — сумма
+- **difference** — разность
+- **fraction** — дробь
+- **decimal** — десятичная дробь
+- **even number** — чётное число
+- **odd number** — нечётное число
+- **equation** — уравнение
+- **formula** — формула
+- **angle** — угол
+- **circle** — круг
+- **square** — квадрат
+- **triangle** — треугольник
+- **length** — длина
+- **width** — ширина
+- **height** — высота
+- **area** — площадь
+- **graph / chart** — график, диаграмма
+- **thousand** — тысяча
+- **million** — миллион
+- **billion** — миллиард
+
+## Phrases
+
+- **According to the study, ...** — Согласно исследованию, ...
+- **Scientists have discovered that ...** — Учёные обнаружили, что ...
+- **Research shows that ...** — Исследования показывают, что ...
+- **There is no evidence that ...** — Нет доказательств того, что ...
+- **It has been proven that ...** — Доказано, что ...
+- **to carry out an experiment** — проводить эксперимент
+- **to collect data** — собирать данные
+- **to draw a conclusion** — сделать вывод
+- **to make a discovery** — совершить открытие
+- **Two plus two equals four.** — Два плюс два равно четыре.
+- **Water boils at 100 degrees Celsius.** — Вода кипит при 100 градусах Цельсия.
+- **How does it work?** — Как это работает?
+- **to conduct research** — проводить исследование
+- **to support a theory** — подтверждать теорию
+- **to be based on** — основываться на
+- **to lead to** — приводить к
+- **on average** — в среднем
+- **What is it made of?** — Из чего это сделано?
+- **It consists of three parts.** — Это состоит из трёх частей.
+- **The results were unexpected.** — Результаты оказались неожиданными.
+- **The Earth goes around the Sun.** — Земля вращается вокруг Солнца.
+- **Light travels faster than sound.** — Свет движется быстрее звука.
+- **Ten minus three is seven.** — Десять минус три — семь.
+- **Five times six is thirty.** — Пятью шесть — тридцать.
+- **Ten divided by two is five.** — Десять разделить на два — пять.
+- **It's not rocket science.** — Это не так уж сложно.
+- **Nobody knows for sure.** — Никто точно не знает.

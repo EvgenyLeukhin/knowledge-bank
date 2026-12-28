@@ -1,6 +1,6 @@
 ---
 title: Dictinory 5000
-sidebar_position: 1
+sidebar_position: 22
 ---
 
 <table id="wordlist">

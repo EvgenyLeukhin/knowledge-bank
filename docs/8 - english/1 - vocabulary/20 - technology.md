@@ -2,3 +2,286 @@
 title: Technology
 sidebar_position: 20
 ---
+
+## Devices
+
+- **device** — устройство
+- **computer** — компьютер
+- **laptop** — ноутбук
+- **smartphone** — смартфон
+- **tablet** — планшет
+- **smartwatch** — умные часы
+- **headphones** — наушники
+- **printer** — принтер
+- **camera** — камера
+- **TV** — телевизор
+- **router** — роутер
+- **drone** — дрон
+- **robot** — робот
+- **desktop computer** — настольный компьютер
+- **game console** — игровая приставка
+- **e-reader** — электронная книга (устройство)
+- **earbuds** — беспроводные наушники-вкладыши
+- **speaker** — колонка
+- **projector** — проектор
+- **scanner** — сканер
+- **webcam** — веб-камера
+- **microphone** — микрофон
+- **action camera** — экшн-камера
+- **power bank** — внешний аккумулятор
+- **smart speaker** — умная колонка
+- **gadget** — гаджет
+- **appliance** — бытовой прибор
+
+## Computer parts
+
+- **screen / display** — экран
+- **monitor** — монитор
+- **keyboard** — клавиатура
+- **mouse** — мышь
+- **processor (CPU)** — процессор
+- **graphics card (GPU)** — видеокарта
+- **memory (RAM)** — оперативная память
+- **hard drive** — жёсткий диск
+- **flash drive** — флешка
+- **battery** — батарея, аккумулятор
+- **charger** — зарядное устройство
+- **cable** — кабель
+- **port** — разъём, порт
+- **button** — кнопка
+- **motherboard** — материнская плата
+- **solid-state drive (SSD)** — твердотельный накопитель
+- **power supply** — блок питания
+- **cooling fan** — вентилятор охлаждения
+- **touchscreen** — сенсорный экран
+- **touchpad / trackpad** — тачпад
+- **memory card** — карта памяти
+- **adapter** — переходник
+- **plug** — вилка, штекер
+- **key** — клавиша
+- **space bar** — пробел
+- **storage** — хранилище, объём памяти
+
+## Software
+
+- **software** — программное обеспечение
+- **hardware** — аппаратное обеспечение
+- **operating system** — операционная система
+- **app / application** — приложение
+- **program** — программа
+- **update** — обновление
+- **version** — версия
+- **settings** — настройки
+- **feature** — функция, возможность
+- **file** — файл
+- **folder** — папка
+- **window** — окно
+- **tab** — вкладка
+- **backup** — резервная копия
+- **bug** — ошибка в программе
+- **antivirus** — антивирус
+- **driver** — драйвер
+- **interface** — интерфейс
+- **menu** — меню
+- **icon** — иконка
+- **cursor** — курсор
+- **notification** — уведомление
+- **shortcut** — сочетание клавиш, ярлык
+- **spreadsheet** — электронная таблица
+- **text editor** — текстовый редактор
+- **license** — лицензия
+- **subscription** — подписка
+- **free trial** — бесплатный пробный период
+- **open source** — открытый исходный код
+- **error message** — сообщение об ошибке
+- **screenshot** — снимок экрана
+
+## Internet
+
+- **internet** — интернет
+- **website** — сайт
+- **web page** — веб-страница
+- **browser** — браузер
+- **search engine** — поисковая система
+- **link** — ссылка
+- **email** — электронная почта
+- **attachment** — вложение
+- **account** — учётная запись
+- **username** — имя пользователя
+- **password** — пароль
+- **connection** — соединение
+- **wireless** — беспроводной
+- **cloud storage** — облачное хранилище
+- **online / offline** — в сети / не в сети
+- **home page** — главная страница
+- **domain** — домен
+- **IP address** — IP-адрес
+- **bookmark** — закладка
+- **cookies** — файлы cookie
+- **search query** — поисковый запрос
+- **download speed** — скорость загрузки
+- **mobile data** — мобильный интернет
+- **hotspot** — точка доступа
+- **signal** — сигнал
+- **inbox** — входящие
+- **spam** — спам
+- **message** — сообщение
+- **chat** — чат
+- **video call** — видеозвонок
+- **profile** — профиль
+- **user** — пользователь
+- **traffic** — трафик
+
+## Actions
+
+- **to turn on** — включить
+- **to turn off** — выключить
+- **to restart** — перезагрузить
+- **to charge** — заряжать
+- **to plug in** — подключить к розетке
+- **to unplug** — отключить от розетки
+- **to click** — нажать, кликнуть
+- **to scroll** — прокручивать
+- **to type** — печатать
+- **to copy** — копировать
+- **to paste** — вставить
+- **to save** — сохранить
+- **to delete** — удалить
+- **to download** — скачать
+- **to upload** — загрузить (на сервер)
+- **to install** — установить
+- **to log in / to sign in** — войти в аккаунт
+- **to log out / to sign out** — выйти из аккаунта
+- **to sign up** — зарегистрироваться
+- **to press** — нажать (кнопку)
+- **to swipe** — смахнуть
+- **to tap** — коснуться
+- **to drag and drop** — перетащить
+- **to zoom in** — приблизить
+- **to zoom out** — отдалить
+- **to search** — искать
+- **to browse** — просматривать сайты
+- **to open** — открыть
+- **to close** — закрыть
+- **to cut** — вырезать
+- **to undo** — отменить действие
+- **to print** — печатать на принтере
+- **to scan** — сканировать
+- **to attach** — прикрепить
+- **to forward** — переслать
+- **to reply** — ответить
+- **to back up** — сделать резервную копию
+- **to update** — обновить
+- **to uninstall** — удалить программу
+- **to connect** — подключить(ся)
+- **to sync** — синхронизировать
+- **to unlock** — разблокировать
+- **to mute** — отключить звук
+
+## Development
+
+- **developer** — разработчик
+- **code** — код
+- **programming language** — язык программирования
+- **database** — база данных
+- **server** — сервер
+- **framework** — фреймворк
+- **library** — библиотека
+- **variable** — переменная
+- **function** — функция
+- **array** — массив
+- **loop** — цикл
+- **branch** — ветка
+- **release** — релиз
+- **to debug** — отлаживать
+- **to deploy** — развернуть
+- **to run** — запускать
+- **to test** — тестировать
+- **frontend** — фронтенд
+- **backend** — бэкенд
+- **full-stack developer** — фулстек-разработчик
+- **repository** — репозиторий
+- **commit** — коммит
+- **pull request** — пул-реквест
+- **merge conflict** — конфликт слияния
+- **code review** — код-ревью
+- **string** — строка
+- **object** — объект
+- **class** — класс
+- **condition** — условие
+- **dependency** — зависимость
+- **environment** — окружение
+- **request** — запрос
+- **response** — ответ
+- **testing** — тестирование
+- **performance** — производительность
+- **requirement** — требование
+- **documentation** — документация
+- **to refactor** — рефакторить
+- **to implement** — реализовать
+- **to compile** — компилировать
+- **to fix a bug** — исправить ошибку
+
+## Modern technology
+
+- **artificial intelligence (AI)** — искусственный интеллект
+- **machine learning** — машинное обучение
+- **neural network** — нейросеть
+- **virtual reality (VR)** — виртуальная реальность
+- **cybersecurity** — кибербезопасность
+- **data protection** — защита данных
+- **electric car** — электромобиль
+- **3D printer** — 3D-принтер
+- **chatbot** — чат-бот
+- **voice assistant** — голосовой помощник
+- **prompt** — запрос к нейросети
+- **big data** — большие данные
+- **cloud computing** — облачные вычисления
+- **blockchain** — блокчейн
+- **cryptocurrency** — криптовалюта
+- **smart home** — умный дом
+- **self-driving car** — беспилотный автомобиль
+- **augmented reality (AR)** — дополненная реальность
+- **facial recognition** — распознавание лиц
+- **two-factor authentication** — двухфакторная аутентификация
+- **encryption** — шифрование
+- **hacker** — хакер
+- **data leak** — утечка данных
+- **automation** — автоматизация
+
+## Phrases
+
+- **My phone is dead.** — У меня сел телефон.
+- **My battery is low.** — У меня садится батарея.
+- **Do you have a charger?** — У тебя есть зарядка?
+- **The internet is down.** — Интернет не работает.
+- **The connection is slow.** — Соединение медленное.
+- **I forgot my password.** — Я забыл пароль.
+- **My computer froze.** — У меня завис компьютер.
+- **The app keeps crashing.** — Приложение постоянно вылетает.
+- **Try turning it off and on again.** — Попробуй выключить и включить снова.
+- **It doesn't work.** — Это не работает.
+- **Can you send me the link?** — Можешь прислать ссылку?
+- **I'll text you.** — Я тебе напишу.
+- **You're on mute.** — У вас выключен микрофон.
+- **Can you share your screen?** — Можете показать свой экран?
+- **The file won't open.** — Файл не открывается.
+- **It works on my machine.** — У меня всё работает.
+- **Is there Wi-Fi here?** — Здесь есть Wi-Fi?
+- **I can't connect to the Wi-Fi.** — Не могу подключиться к Wi-Fi.
+- **There's no signal here.** — Здесь не ловит связь.
+- **Can you hear me?** — Вы меня слышите?
+- **You're breaking up.** — Вы пропадаете, связь прерывается.
+- **Can I charge my phone here?** — Можно здесь зарядить телефон?
+- **I need to update the app.** — Мне нужно обновить приложение.
+- **My laptop is running slow.** — Мой ноутбук тормозит.
+- **I've run out of storage.** — У меня закончилось место.
+- **Did you save the file?** — Ты сохранил файл?
+- **I accidentally deleted it.** — Я случайно это удалил.
+- **Click on the link below.** — Нажмите на ссылку ниже.
+- **My account was hacked.** — Мой аккаунт взломали.
+- **Just google it.** — Просто загугли.
+- **I've found a bug.** — Я нашёл баг.
+- **Have you pushed your changes?** — Ты запушил изменения?
+- **The tests are failing.** — Тесты падают.
+- **Let's roll it back.** — Давайте откатим.

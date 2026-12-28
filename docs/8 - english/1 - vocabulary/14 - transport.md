@@ -2,3 +2,211 @@
 title: Transport
 sidebar_position: 14
 ---
+
+## Types of transport
+
+- **car** — машина
+- **bus** — автобус
+- **minibus** — маршрутка, микроавтобус
+- **trolleybus** — троллейбус
+- **tram** — трамвай
+- **subway / underground / metro** — метро
+- **train** — поезд
+- **taxi / cab** — такси
+- **truck / lorry** — грузовик
+- **motorcycle** — мотоцикл
+- **bicycle / bike** — велосипед
+- **scooter** — самокат, скутер
+- **plane** — самолёт
+- **helicopter** — вертолёт
+- **ship** — корабль
+- **boat** — лодка
+- **ferry** — паром
+- **van** — фургон
+- **SUV** — внедорожник
+- **convertible** — кабриолет
+- **electric scooter** — электросамокат
+- **commuter train** — электричка
+- **high-speed train** — скоростной поезд
+- **cable car** — канатная дорога
+- **yacht** — яхта
+- **cruise ship** — круизный лайнер
+- **submarine** — подводная лодка
+- **fire engine** — пожарная машина
+- **tractor** — трактор
+- **hot-air balloon** — воздушный шар
+- **vehicle** — транспортное средство
+
+## Public transport
+
+- **public transport** — общественный транспорт
+- **bus stop** — автобусная остановка
+- **station** — станция, вокзал
+- **platform** — платформа
+- **ticket** — билет
+- **fare** — стоимость проезда
+- **route** — маршрут
+- **timetable / schedule** — расписание
+- **passenger** — пассажир
+- **seat** — место
+- **transfer** — пересадка
+- **to get on** — садиться (в автобус, поезд)
+- **to get off** — выходить (из автобуса, поезда)
+- **to change trains** — пересесть на другой поезд
+- **to miss the bus** — опоздать на автобус
+- **to catch the train** — успеть на поезд
+- **rush hour** — час пик
+- **conductor** — кондуктор
+- **travel card / pass** — проездной
+- **ticket machine** — билетный автомат
+- **ticket office** — билетная касса
+- **turnstile** — турникет
+- **line** — линия
+- **terminus / last stop** — конечная
+- **carriage / car** — вагон
+- **compartment** — купе
+- **upper berth** — верхняя полка
+- **lower berth** — нижняя полка
+- **handrail** — поручень
+- **escalator** — эскалатор
+- **exit** — выход
+- **direction** — направление
+- **to validate a ticket** — прокомпостировать билет
+- **to give up your seat** — уступить место
+
+## Car
+
+- **driver** — водитель
+- **driver's license** — водительские права
+- **steering wheel** — руль
+- **wheel** — колесо
+- **tire** — шина
+- **engine** — двигатель
+- **brake** — тормоз
+- **gas pedal / accelerator** — педаль газа
+- **gear** — передача
+- **seat belt** — ремень безопасности
+- **headlights** — фары
+- **windshield / windscreen** — лобовое стекло
+- **trunk / boot** — багажник
+- **hood / bonnet** — капот
+- **gas / petrol** — бензин
+- **gas station / petrol station** — заправка
+- **to drive** — водить
+- **to park** — парковаться
+- **to get in** — сесть (в машину)
+- **to get out** — выйти (из машины)
+- **dashboard** — приборная панель
+- **clutch** — сцепление
+- **handbrake** — ручной тормоз
+- **horn** — клаксон
+- **rear-view mirror** — зеркало заднего вида
+- **turn signal / indicator** — поворотник
+- **windshield wipers** — дворники
+- **bumper** — бампер
+- **license plate** — номерной знак
+- **spare tire** — запасное колесо
+- **fuel** — топливо
+- **manual transmission** — механическая коробка
+- **automatic transmission** — автоматическая коробка
+- **car wash** — автомойка
+- **car insurance** — автостраховка
+- **car rental** — прокат автомобилей
+- **to start the engine** — завести двигатель
+- **to reverse** — сдавать назад
+- **to give someone a lift** — подвезти кого-то
+
+## On the road
+
+- **traffic** — дорожное движение
+- **traffic jam** — пробка
+- **highway / motorway** — шоссе, автомагистраль
+- **lane** — полоса
+- **road sign** — дорожный знак
+- **speed limit** — ограничение скорости
+- **parking lot / car park** — парковка
+- **roundabout** — круговое движение
+- **pedestrian** — пешеход
+- **accident** — авария
+- **to overtake** — обгонять
+- **to slow down** — замедляться
+- **to speed up** — ускоряться
+- **to break down** — сломаться
+- **junction** — развязка, перекрёсток
+- **tunnel** — туннель
+- **toll road** — платная дорога
+- **detour / diversion** — объезд
+- **roadworks** — дорожные работы
+- **one-way street** — улица с односторонним движением
+- **no parking** — парковка запрещена
+- **pothole** — яма на дороге
+- **speeding** — превышение скорости
+- **speed camera** — камера контроля скорости
+- **traffic police** — дорожная полиция
+- **right of way** — преимущество проезда
+- **to give way / to yield** — уступить дорогу
+- **to change lanes** — перестроиться
+- **to make a U-turn** — развернуться
+- **to crash** — разбиться, врезаться
+
+## Bicycle
+
+- **handlebars** — руль велосипеда
+- **saddle** — седло
+- **pedal** — педаль
+- **chain** — цепь
+- **frame** — рама
+- **helmet** — шлем
+- **bike lane** — велодорожка
+- **pump** — насос
+- **flat tire** — проколотое колесо
+- **mountain bike** — горный велосипед
+- **road bike** — шоссейный велосипед
+- **fork** — вилка
+- **suspension** — амортизация
+- **gears** — передачи
+- **disc brakes** — дисковые тормоза
+- **spoke** — спица
+- **inner tube** — камера
+- **bell** — звонок
+- **bike lock** — велозамок
+- **rear light** — задний фонарь
+- **bottle cage** — держатель фляги
+- **to ride a bike** — ездить на велосипеде
+- **to pump up a tire** — накачать колесо
+- **to change gears** — переключать передачи
+
+## Phrases
+
+- **How do you get to work?** — Как вы добираетесь до работы?
+- **I go to work by bus.** — Я езжу на работу на автобусе.
+- **Which bus goes to the center?** — Какой автобус идёт до центра?
+- **Does this bus go to ...?** — Этот автобус идёт до ...?
+- **Where should I get off?** — Где мне выходить?
+- **What time is the next train?** — Во сколько следующий поезд?
+- **Is this seat taken?** — Это место занято?
+- **How long does it take?** — Сколько времени это занимает?
+- **Could you drop me off here?** — Можете высадить меня здесь?
+- **I'm stuck in traffic.** — Я застрял в пробке.
+- **Fasten your seat belt.** — Пристегнитесь.
+- **My car broke down.** — У меня сломалась машина.
+- **We've run out of gas.** — У нас закончился бензин.
+- **I have a flat tire.** — У меня спустило колесо.
+- **I'll pick you up at six.** — Я заеду за тобой в шесть.
+- **A ticket to Omsk, please.** — Билет до Омска, пожалуйста.
+- **How much is the fare?** — Сколько стоит проезд?
+- **How often do the buses run?** — Как часто ходят автобусы?
+- **I missed my stop.** — Я проехал свою остановку.
+- **Do I need to change?** — Мне нужно делать пересадку?
+- **What's the next stop?** — Какая следующая остановка?
+- **The train is late.** — Поезд опаздывает.
+- **Mind the gap.** — Осторожно, зазор (между поездом и платформой).
+- **Can you call me a taxi?** — Можете вызвать мне такси?
+- **To the airport, please.** — В аэропорт, пожалуйста.
+- **Can you give me a lift?** — Можешь меня подвезти?
+- **Do you know how to drive?** — Вы умеете водить?
+- **Can I park here?** — Здесь можно припарковаться?
+- **Fill it up, please.** — Полный бак, пожалуйста.
+- **There's been an accident.** — Произошла авария.
+- **Slow down!** — Сбавь скорость!
+- **I prefer cycling to driving.** — Я предпочитаю велосипед машине.

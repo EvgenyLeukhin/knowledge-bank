@@ -3,6 +3,244 @@ title: Culture
 sidebar_position: 16
 ---
 
-Holidays and celebrations
-History
-Art / literature / books
+## Culture and traditions
+
+- **culture** — культура
+- **tradition** — традиция
+- **custom** — обычай
+- **heritage** — наследие
+- **religion** — религия
+- **belief** — вера, убеждение
+- **language** — язык
+- **folk** — народный
+- **society** — общество
+- **generation** — поколение
+- **values** — ценности
+- **identity** — самобытность
+- **nation** — нация
+- **ethnic group** — этническая группа
+- **diversity** — разнообразие
+- **folklore** — фольклор
+- **legend** — легенда
+- **myth** — миф
+- **ritual** — обряд
+- **superstition** — суеверие
+- **etiquette** — этикет
+- **manners** — манеры
+- **national costume** — национальный костюм
+- **folk dance** — народный танец
+- **craft** — ремесло
+- **stereotype** — стереотип
+- **hospitality** — гостеприимство
+- **cultural shock / culture shock** — культурный шок
+- **prayer** — молитва
+- **temple** — храм
+
+## Holidays and celebrations
+
+- **holiday** — праздник
+- **celebration** — празднование
+- **New Year's Eve** — канун Нового года
+- **Christmas** — Рождество
+- **Easter** — Пасха
+- **birthday** — день рождения
+- **wedding** — свадьба
+- **anniversary** — годовщина
+- **Victory Day** — День Победы
+- **party** — вечеринка
+- **guest** — гость
+- **gift / present** — подарок
+- **greeting card** — открытка
+- **fireworks** — фейерверк
+- **candle** — свеча
+- **decoration** — украшение
+- **toast** — тост
+- **to celebrate** — праздновать
+- **to invite** — приглашать
+- **to congratulate** — поздравлять
+- **to make a wish** — загадать желание
+- **public holiday** — государственный праздник
+- **Christmas Eve** — сочельник
+- **International Women's Day** — Международный женский день
+- **Valentine's Day** — День святого Валентина
+- **Halloween** — Хэллоуин
+- **Thanksgiving** — День благодарения
+- **Santa Claus** — Санта-Клаус
+- **Father Frost** — Дед Мороз
+- **Christmas tree** — рождественская ёлка
+- **garland** — гирлянда
+- **parade** — парад
+- **carnival** — карнавал
+- **costume** — костюм
+- **balloon** — воздушный шар
+- **birthday cake** — праздничный торт
+- **surprise** — сюрприз
+- **host** — хозяин, принимающий гостей
+- **to decorate** — украшать
+- **to wrap a present** — упаковать подарок
+- **to throw a party** — устроить вечеринку
+- **to make a toast** — произнести тост
+
+## History
+
+- **history** — история
+- **century** — век
+- **ancient** — древний
+- **medieval** — средневековый
+- **modern** — современный
+- **the Middle Ages** — Средние века
+- **empire** — империя
+- **king** — король
+- **queen** — королева
+- **emperor** — император
+- **war** — война
+- **battle** — битва
+- **revolution** — революция
+- **independence** — независимость
+- **castle** — замок
+- **palace** — дворец
+- **monument** — памятник
+- **ruins** — руины
+- **archaeology** — археология
+- **event** — событие
+- **BC / AD** — до нашей эры / нашей эры
+- **prehistoric** — доисторический
+- **the Stone Age** — каменный век
+- **the Renaissance** — эпоха Возрождения
+- **civilization** — цивилизация
+- **knight** — рыцарь
+- **slave** — раб
+- **colony** — колония
+- **tsar** — царь
+- **noble** — дворянин, знатный
+- **peasant** — крестьянин
+- **World War II** — Вторая мировая война
+- **the Cold War** — холодная война
+- **invasion** — вторжение
+- **victory** — победа
+- **era** — эпоха
+- **decade** — десятилетие
+- **historian** — историк
+- **fortress** — крепость
+- **to conquer** — завоевать
+- **to rule** — править
+- **to found** — основать
+
+## Art
+
+- **art** — искусство
+- **artist** — художник
+- **painting** — картина, живопись
+- **drawing** — рисунок
+- **portrait** — портрет
+- **landscape** — пейзаж
+- **still life** — натюрморт
+- **sculpture** — скульптура
+- **masterpiece** — шедевр
+- **exhibition** — выставка
+- **gallery** — галерея
+- **museum** — музей
+- **photography** — фотография (искусство)
+- **architecture** — архитектура
+- **theater** — театр
+- **play** — пьеса
+- **ballet** — балет
+- **opera** — опера
+- **stage** — сцена
+- **audience** — зрители
+- **sculptor** — скульптор
+- **canvas** — холст
+- **brush** — кисть
+- **oil painting** — картина маслом
+- **watercolor** — акварель
+- **sketch** — набросок
+- **abstract art** — абстрактное искусство
+- **contemporary art** — современное искусство
+- **graffiti** — граффити
+- **exhibit** — экспонат
+- **collection** — коллекция
+- **curtain** — занавес
+- **rehearsal** — репетиция
+- **performance** — представление
+- **musical** — мюзикл
+- **circus** — цирк
+- **to paint** — писать красками
+- **to draw** — рисовать
+- **to depict** — изображать
+
+## Literature and books
+
+- **literature** — литература
+- **book** — книга
+- **author / writer** — автор / писатель
+- **poet** — поэт
+- **poem** — стихотворение
+- **poetry** — поэзия
+- **novel** — роман
+- **short story** — рассказ
+- **fairy tale** — сказка
+- **fiction** — художественная литература
+- **non-fiction** — документальная литература
+- **science fiction** — научная фантастика
+- **detective story** — детектив
+- **biography** — биография
+- **chapter** — глава
+- **plot** — сюжет
+- **main character** — главный герой
+- **cover** — обложка
+- **page** — страница
+- **quote** — цитата
+- **bestseller** — бестселлер
+- **classic** — классика
+- **e-book** — электронная книга
+- **audiobook** — аудиокнига
+- **paperback** — книга в мягкой обложке
+- **hardcover** — книга в твёрдой обложке
+- **comic book** — комикс
+- **diary** — дневник
+- **thriller** — триллер
+- **title** — название
+- **translation** — перевод
+- **publisher** — издатель
+- **reader** — читатель
+- **narrator** — рассказчик
+- **rhyme** — рифма
+- **metaphor** — метафора
+- **moral** — мораль
+- **bookmark** — закладка
+- **to publish** — издавать
+
+## Phrases
+
+- **Happy New Year!** — С Новым годом!
+- **Merry Christmas!** — С Рождеством!
+- **Happy birthday!** — С днём рождения!
+- **Best wishes!** — С наилучшими пожеланиями!
+- **Cheers!** — За здоровье! (тост)
+- **How do you celebrate New Year?** — Как вы отмечаете Новый год?
+- **Thank you for inviting me.** — Спасибо за приглашение.
+- **This is for you.** — Это тебе.
+- **It's a tradition in our family.** — Это традиция в нашей семье.
+- **It was built in the 18th century.** — Это построено в XVIII веке.
+- **Who painted this picture?** — Кто написал эту картину?
+- **What are you reading?** — Что ты читаешь?
+- **What is the book about?** — О чём эта книга?
+- **It's based on a true story.** — Основано на реальных событиях.
+- **I couldn't put it down.** — Я не мог оторваться (от книги).
+- **When in Rome, do as the Romans do.** — В чужой монастырь со своим уставом не ходят.
+- **Happy holidays!** — С праздником! С праздниками!
+- **Happy anniversary!** — С годовщиной!
+- **Happy Easter!** — С Пасхой!
+- **I wish you health and happiness.** — Желаю здоровья и счастья.
+- **Make a wish!** — Загадай желание!
+- **You shouldn't have!** — Ну зачем же, не стоило! (о подарке)
+- **What are you doing for New Year?** — Что делаешь на Новый год?
+- **Shall I bring anything?** — Мне что-нибудь принести?
+- **It's considered rude here.** — Здесь это считается невежливым.
+- **What's the custom here?** — Как здесь принято?
+- **Is the museum open today?** — Музей сегодня открыт?
+- **How old is this building?** — Сколько лет этому зданию?
+- **Who wrote this book?** — Кто написал эту книгу?
+- **Who is your favorite author?** — Кто ваш любимый писатель?
+- **I'm halfway through the book.** — Я прочитал полкниги.
+- **I'm not really into modern art.** — Я не очень люблю современное искусство.

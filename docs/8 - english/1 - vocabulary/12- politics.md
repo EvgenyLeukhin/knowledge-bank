@@ -3,8 +3,276 @@ title: Politics
 sidebar_position: 12
 ---
 
-business
-law
-crime
-Economy
-Immigration / society
+## Government
+
+- **politics** — политика
+- **politician** — политик
+- **government** — правительство
+- **state** — государство, штат
+- **country** — страна
+- **president** — президент
+- **prime minister** — премьер-министр
+- **minister** — министр
+- **parliament** — парламент
+- **party** — партия
+- **democracy** — демократия
+- **constitution** — конституция
+- **election** — выборы
+- **vote** — голос, голосовать
+- **candidate** — кандидат
+- **citizen** — гражданин
+- **power** — власть
+- **reform** — реформа
+- **foreign policy** — внешняя политика
+- **embassy** — посольство
+- **treaty** — международный договор
+- **sanctions** — санкции
+- **war** — война
+- **peace** — мир
+- **authorities** — власти
+- **republic** — республика
+- **monarchy** — монархия
+- **mayor** — мэр
+- **governor** — губернатор
+- **senator** — сенатор
+- **member of parliament (MP)** — член парламента
+- **ambassador** — посол
+- **opposition** — оппозиция
+- **coalition** — коалиция
+- **campaign** — кампания
+- **ballot** — избирательный бюллетень
+- **polling station** — избирательный участок
+- **referendum** — референдум
+- **debate** — дебаты
+- **speech** — речь
+- **protest** — протест
+- **army** — армия
+- **national security** — национальная безопасность
+- **negotiations** — переговоры
+- **ally** — союзник
+- **conflict** — конфликт
+
+## Business
+
+- **business** — бизнес, дело
+- **company** — компания
+- **owner** — владелец
+- **founder** — основатель
+- **partner** — партнёр
+- **customer** — клиент
+- **competitor** — конкурент
+- **market** — рынок
+- **goods** — товары
+- **service** — услуга
+- **profit** — прибыль
+- **loss** — убыток
+- **revenue** — выручка
+- **investment** — инвестиция
+- **startup** — стартап
+- **advertising** — реклама
+- **deal** — сделка
+- **to negotiate** — вести переговоры
+- **to sign a contract** — подписать договор
+- **to go bankrupt** — обанкротиться
+- **entrepreneur** — предприниматель
+- **investor** — инвестор
+- **shareholder** — акционер
+- **supplier** — поставщик
+- **wholesale** — оптовая торговля
+- **retail** — розничная торговля
+- **small business** — малый бизнес
+- **corporation** — корпорация
+- **brand** — бренд
+- **strategy** — стратегия
+- **target audience** — целевая аудитория
+- **competition** — конкуренция
+- **business plan** — бизнес-план
+- **turnover** — оборот
+- **merger** — слияние
+- **to launch** — запустить
+- **to invest** — инвестировать
+- **to expand** — расширяться
+
+## Economy
+
+- **economy** — экономика
+- **economic growth** — экономический рост
+- **crisis** — кризис
+- **inflation** — инфляция
+- **unemployment** — безработица
+- **tax** — налог
+- **budget** — бюджет
+- **income** — доход
+- **expenses** — расходы
+- **trade** — торговля
+- **import** — импорт
+- **export** — экспорт
+- **supply and demand** — спрос и предложение
+- **stock market** — фондовый рынок
+- **share** — акция
+- **poverty** — бедность
+- **wealth** — богатство
+- **GDP** — ВВП
+- **recession** — рецессия
+- **currency** — валюта
+- **central bank** — центральный банк
+- **interest rate** — процентная ставка
+- **public debt** — государственный долг
+- **subsidy** — субсидия
+- **minimum wage** — минимальная зарплата
+- **cost of living** — стоимость жизни
+- **standard of living** — уровень жизни
+- **consumer** — потребитель
+- **industry** — промышленность, отрасль
+- **agriculture** — сельское хозяйство
+- **raw materials** — сырьё
+- **shortage** — дефицит
+- **to increase** — увеличивать(ся)
+- **to decrease** — уменьшать(ся)
+
+## Law
+
+- **law** — закон, право
+- **legal** — законный, юридический
+- **illegal** — незаконный
+- **court** — суд
+- **judge** — судья
+- **lawyer** — юрист, адвокат
+- **trial** — судебный процесс
+- **witness** — свидетель
+- **evidence** — улики, доказательства
+- **guilty** — виновный
+- **innocent** — невиновный
+- **sentence** — приговор
+- **fine** — штраф
+- **prison / jail** — тюрьма
+- **right** — право
+- **to sue** — подать в суд
+- **to break the law** — нарушить закон
+- **attorney** — адвокат (США)
+- **prosecutor** — прокурор
+- **jury** — присяжные
+- **defendant** — подсудимый
+- **lawsuit** — судебный иск
+- **verdict** — вердикт
+- **appeal** — апелляция
+- **rule** — правило
+- **regulation** — норма, регулирование
+- **contract** — договор
+- **copyright** — авторское право
+- **to ban** — запретить
+- **to allow** — разрешить
+- **to obey the law** — соблюдать закон
+- **to testify** — давать показания
+
+## Crime
+
+- **crime** — преступление, преступность
+- **criminal** — преступник
+- **victim** — жертва
+- **suspect** — подозреваемый
+- **theft** — кража
+- **thief** — вор
+- **robbery** — ограбление
+- **burglary** — кража со взломом
+- **murder** — убийство
+- **fraud** — мошенничество
+- **scammer** — мошенник
+- **bribe** — взятка
+- **corruption** — коррупция
+- **to steal** — красть
+- **to commit a crime** — совершить преступление
+- **to arrest** — арестовать
+- **to investigate** — расследовать
+- **pickpocket** — карманник
+- **burglar** — вор-взломщик
+- **murderer** — убийца
+- **kidnapping** — похищение
+- **blackmail** — шантаж
+- **vandalism** — вандализм
+- **smuggling** — контрабанда
+- **violence** — насилие
+- **weapon** — оружие
+- **identity theft** — кража личных данных
+- **phishing** — фишинг
+- **detective** — следователь, детектив
+- **clue** — улика, зацепка
+- **fingerprint** — отпечаток пальца
+- **to rob** — грабить
+- **to escape** — сбежать
+- **to punish** — наказывать
+
+## Immigration and society
+
+- **society** — общество
+- **population** — население
+- **immigrant** — иммигрант
+- **immigration** — иммиграция
+- **refugee** — беженец
+- **border** — граница
+- **citizenship** — гражданство
+- **visa** — виза
+- **residence permit** — вид на жительство
+- **work permit** — разрешение на работу
+- **human rights** — права человека
+- **equality** — равенство
+- **freedom** — свобода
+- **freedom of speech** — свобода слова
+- **minority** — меньшинство
+- **majority** — большинство
+- **pension** — пенсия
+- **charity** — благотворительность
+- **volunteer** — волонтёр
+- **foreigner** — иностранец
+- **resident** — житель, резидент
+- **asylum** — убежище
+- **migrant worker** — трудовой мигрант
+- **native** — коренной житель
+- **community** — сообщество
+- **welfare** — социальное обеспечение
+- **middle class** — средний класс
+- **inequality** — неравенство
+- **discrimination** — дискриминация
+- **gender** — пол, гендер
+- **homeless** — бездомный
+- **healthcare** — здравоохранение
+- **public opinion** — общественное мнение
+- **to emigrate** — эмигрировать
+- **to integrate** — интегрироваться
+- **to settle down** — обосноваться
+
+## Phrases
+
+- **to hold elections** — проводить выборы
+- **to vote for** — голосовать за
+- **to vote against** — голосовать против
+- **to pass a law** — принять закон
+- **to run a business** — вести бизнес
+- **to pay taxes** — платить налоги
+- **to apply for a visa** — подать заявление на визу
+- **Prices are going up.** — Цены растут.
+- **The economy is growing.** — Экономика растёт.
+- **He was found guilty.** — Его признали виновным.
+- **She was fined for speeding.** — Её оштрафовали за превышение скорости.
+- **My wallet was stolen.** — У меня украли кошелёк.
+- **Call the police!** — Вызовите полицию!
+- **I'd like to report a crime.** — Я хочу заявить о преступлении.
+- **It's against the law.** — Это противозаконно.
+- **I'm not interested in politics.** — Я не интересуюсь политикой.
+- **to win an election** — выиграть выборы
+- **to come to power** — прийти к власти
+- **to take office** — вступить в должность
+- **to reach an agreement** — достичь соглашения
+- **to make a profit** — получать прибыль
+- **to cut costs** — сокращать расходы
+- **to raise taxes** — повышать налоги
+- **to go to court** — обратиться в суд
+- **to serve a sentence** — отбывать наказание
+- **Who are you voting for?** — За кого вы голосуете?
+- **The cost of living is rising.** — Стоимость жизни растёт.
+- **He runs his own business.** — У него свой бизнес.
+- **It's a win-win situation.** — Это выгодно обеим сторонам.
+- **I've been robbed.** — Меня ограбили.
+- **I need a lawyer.** — Мне нужен адвокат.
+- **I've applied for citizenship.** — Я подал на гражданство.
+- **How long is the visa valid?** — Как долго действует виза?

@@ -1,6 +1,6 @@
 ---
 title: Idioms
-sidebar_position: 2
+sidebar_position: 23
 ---
 
 Collocations
