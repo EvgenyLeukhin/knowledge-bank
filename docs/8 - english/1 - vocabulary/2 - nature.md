@@ -31,7 +31,7 @@ sidebar_position: 2
 - **valley** — долина
 - **forest** — лес
 - **field** — поле
-- <mark>meadow</mark> — луг
+- <mark>meadow</mark> — луг (медал)
 - **desert** — пустыня
 - **river** — река
 - **lake** — озеро
@@ -61,7 +61,7 @@ sidebar_position: 2
 - **river bank** — берег реки
 - **bay** — залив
 - <mark>peninsula</mark> — полуостров
-- <mark>glacier</mark> — ледник
+- <mark>glacier</mark> — ледник (глейшир)
 - **horizon** — горизонт
 - **wave** — волна
 
@@ -78,7 +78,7 @@ sidebar_position: 2
 - **cool** — прохладно
 - **cold** — холодно
 - **freezing** — очень холодно, мороз
-- <mark>humid</mark> — влажно
+- <mark>humid</mark> — влажно (хьюмит)
 - **rain** — дождь
 - **snow** — снег
 - **ice** — лёд
@@ -92,7 +92,8 @@ sidebar_position: 2
 - **degree** — градус
 - **clear** — ясно
 - **chilly** — зябко
-- **mild** — мягкий (о погоде)
+- <mark>mild</mark> — мягкий (о погоде) (майлд)
+- <mark>nasty</mark> — скверная (о погоде)
 - **dry** — сухо
 - **wet** — мокро
 - **icy** — скользко, обледенело
@@ -105,7 +106,7 @@ sidebar_position: 2
 - **thunder** — гром
 - **cloud** — облако
 - **fog** — туман
-- <mark>hurricane</mark> — ураган
+- <mark>hurricane</mark> — ураган (хёрикейн)
 - **heatwave** — период сильной жары
 
 ## Animals
@@ -139,7 +140,7 @@ sidebar_position: 2
 - **fox** — лиса
 - **hare** — заяц
 - **squirrel** — белка
-- <mark>hedgehog</mark> — ёж
+- <mark>hedgehog</mark> — ёж (хедчхог)
 - **deer** — олень
 - **elk / moose** — лось
 - **lion** — лев
@@ -151,6 +152,7 @@ sidebar_position: 2
 - **lizard** — ящерица
 - **frog** — лягушка
 - **eagle** — орёл
+- **hawk** — ястреб
 - **owl** — сова
 - **fish** — рыба
 - **shark** — акула
@@ -171,7 +173,7 @@ sidebar_position: 2
 - **octopus** — осьминог
 - **crab** — краб
 - **penguin** — пингвин
-- <mark>pigeon</mark> — голубь
+- <mark>pigeon</mark> — голубь (пиджин)
 - **sparrow** — воробей
 - **crow** — ворона
 - **swan** — лебедь
@@ -196,8 +198,8 @@ sidebar_position: 2
 - **tree** — дерево
 - **flower** — цветок
 - **grass** — трава
-- <mark>bush</mark> — куст
-- <mark>oak</mark> — дуб
+- <mark>bush</mark> — куст (буш)
+- <mark>oak</mark> — дуб (оук)
 - **birch** — берёза
 - **pine** — сосна
 - **mushroom** — гриб
@@ -207,8 +209,8 @@ sidebar_position: 2
 - <mark>tulip</mark> — тюльпан
 - <mark>daisy</mark> — ромашка, маргаритка
 - **sunflower** — подсолнух
-- <mark>dandelion</mark> — одуванчик
-- <mark>maple</mark> — клён
+- <mark>dandelion</mark> — одуванчик (данделайн)
+- <mark>maple</mark> — клён (мейпл)
 - <mark>spruce</mark> — ель
 - **seed** — семя
 - **trunk** — ствол
@@ -225,7 +227,7 @@ sidebar_position: 2
 - <mark>renewable energy</mark> — возобновляемая энергия
 - <mark>endangered species</mark> — вымирающие виды
 - <mark>flood</mark> — наводнение
-- <mark>drought</mark> — засуха
+- <mark>drought</mark> — засуха (драут)
 - **earthquake** — землетрясение
 - **wildfire** — лесной пожар
 - **carbon footprint** — углеродный след

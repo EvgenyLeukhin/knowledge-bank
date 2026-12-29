@@ -94,9 +94,9 @@ sidebar_position: 2
 - **curious** — любознательный
 - **easy-going** — лёгкий в общении
 - **brave** — смелый
-- <mark>cowardly</mark> — трусливый
+- <mark>cowardly</mark> — трусливый (кавердли)
 - **modest** — скромный
-- <mark>arrogant</mark> — высокомерный
+- <mark>arrogant</mark> — высокомерный (арогант)
 - **responsible** — ответственный
 - **irresponsible** — безответственный
 - **creative** — творческий
@@ -111,7 +111,7 @@ sidebar_position: 2
 - **forgetful** — забывчивый
 - <mark>absent-minded</mark> — рассеянный
 - **bossy** — любящий командовать
-- <mark>sincere</mark> — искренний
+- <mark>sincere</mark> — искренний (сенсир)
 - **open-minded** — открытый новому
 - **sense of humor** — чувство юмора
 
@@ -185,8 +185,8 @@ sidebar_position: 2
 - **playing video games** — видеоигры
 - **free time / spare time** — свободное время
 - **painting** — живопись
-- <mark>knitting</mark> — вязание
-- <mark>sewing</mark> — шитьё
+- <mark>knitting</mark> — вязание (книтин)
+- <mark>sewing</mark> — шитьё (совин)
 - **collecting** — коллекционирование
 - **board games** — настольные игры
 - **video editing** — видеомонтаж

@@ -10,24 +10,25 @@ sidebar_position: 3
 - **face** — лицо
 - **forehead** — лоб
 - **eye** — глаз
-- **eyebrow** — бровь
-- **eyelash** — ресница
+- <mark>eyebrow</mark> — бровь
+- <mark>eyelash</mark> — ресница
 - **ear** — ухо
+- <mark>auricle</mark> — ушная раковина (орекл)
 - **nose** — нос
 - **cheek** — щека
-- **mouth** — рот
+- **mouth** — рот (мауф)
 - **lip** — губа
 - **tooth / teeth** — зуб / зубы
 - **tongue** — язык
 - **chin** — подбородок
 - **neck** — шея
 - **throat** — горло
-- **eyelid** — веко
-- **pupil** — зрачок
-- **nostril** — ноздря
+- <mark>eyelid</mark> — веко
+- **pupil** — зрачок (как ученик)
+- <mark>nostril</mark> — ноздря
 - **jaw** — челюсть
-- **gums** — дёсны
-- **temple** — висок
+- <mark>gums</mark> — дёсны
+- <mark>temple</mark> — висок (как храм)
 - **skull** — череп
 
 ## Body
